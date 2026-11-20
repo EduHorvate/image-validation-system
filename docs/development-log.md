@@ -12,6 +12,9 @@ o desenvolvimento do sistema.
 | 14/11/2026 | Definição do problema | Objetivo estabelecido |
 | 15/11/2026 | Início da documentação | Documentos criados |
 | 15/11/2026 | Levantamento de requisitos | Em andamento |
+| 20/11/2026 | Definição dos critérios de duplicidade | SHA-256 e pHash definidos |
+| 20/11/2026 | Definição do envio de imagens | Uma imagem por vez |
+| 20/11/2026 | Definição do armazenamento | Modelo centralizado |
 
 ## Problemas encontrados
 
@@ -23,8 +26,12 @@ o desenvolvimento do sistema.
 
 ## Decisões técnicas
 
-- A tecnologia de identificação de imagens será definida posteriormente.
+- Utilizar SHA-256 para identificar arquivos exatamente iguais.
+- Utilizar hash perceptual (pHash) para identificar imagens visualmente semelhantes.
+- O sistema permitirá o envio de uma imagem por vez.
+- As imagens serão armazenadas de forma centralizada.
 - O método de autenticação dos colaboradores será definido posteriormente.
+- O limite de similaridade do pHash será definido durante os testes.
 
 ## Aprendizados
 
@@ -33,5 +40,7 @@ o desenvolvimento do sistema.
 
 ## Melhorias futuras
 
-- Identificação de imagens visualmente semelhantes.
-- Histórico de envios dos colaboradores.
+- Aprimorar a identificação de imagens visualmente semelhantes.
+- Desenvolver histórico de envios dos colaboradores.
+- Implementar autenticação dos colaboradores.
+- Definir níveis de acesso para administradores e colaboradores.
