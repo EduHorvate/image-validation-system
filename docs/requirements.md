@@ -24,6 +24,8 @@ registros repetidos.
 - Identificar o colaborador responsável por cada envio.
 - Registrar a data e o horário de cada envio.
 - Manter um histórico dos envios realizados.
+- Identificar arquivos exatamente iguais, mesmo quando possuem nomes diferentes.
+- Identificar imagens visualmente semelhantes, mesmo quando foram redimensionadas, comprimidas ou salvas em formatos diferentes.
 
 
 ## 4. Requisitos Não Funcionais

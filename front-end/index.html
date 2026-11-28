@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Image Validator</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/app.js" defer></script>
+</head>
+
+<body>
+
+    <header class="header">
+        <h1>Image Validator</h1>
+        <p>Sistema de validação de imagens</p>
+    </header>
+
+    <main class="main-content">
+
+        <section class="upload-section">
+
+            <h2>Envio de imagem</h2>
+
+            <p>
+                Selecione uma imagem para verificar
+                se ela pode ser cadastrada.
+            </p>
+
+            <div class="upload-area">
+
+                <input
+                    type="file"
+                    id="image-input"
+                    name="image"
+                    accept="image/*"
+                >
+
+                <label for="image-input">
+                    Selecione uma imagem
+                </label>
+
+                <p>Ou arraste uma imagem até aqui.</p>
+
+            </div>
+
+            <div class="preview-section" aria-live="polite">
+
+                <h3>Pré-visualização</h3>
+
+                <img
+                    id="image-preview"
+                    alt="Pré-visualização da imagem selecionada"
+                    hidden
+                >
+
+            </div>
+
+            <button id="upload-button" type="button" disabled>
+                Enviar imagem
+            </button>
+
+            <p id="status-message" role="status"></p>
+
+        </section>
+
+    </main>
+
+</body>
+
+</html>
