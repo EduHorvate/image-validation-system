@@ -32,38 +32,73 @@ body {
     line-height: 1.5;
 }
 
+/* Container principal */
+.app-container {
+    width: 100%;
+    max-width: 960px;
+    margin: 32px auto;
+    background-color: var(--color-background);
+    border: 1px solid #334155;
+    border-radius: 24px;
+    overflow: hidden;
+}
+
 /* Cabeçalho */
-.header {
-    text-align: center;
-    padding: var(--spacing-large);
+.app-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 18px 16px;
+    background-color: var(--color-surface);
 }
 
-.header h1 {
-    color: var(--color-primary);
-    font-size: 2rem;
-    margin-bottom: var(--spacing-small);
+/* Informações da marca */
+.brand-info h1 {
+    font-size: 1.25rem;
+    margin-bottom: 2px;
 }
 
-.header p {
+.brand-info p {
     color: var(--color-text-secondary);
-    font-size: 1rem;
+    font-size: 0.9rem;
+}
+
+/* Identificação do sistema */
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+/* Ícone do sistema */
+.brand-icon {
+    width: 46px;
+    height: 46px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--color-primary);
+    color: var(--color-background);
+    border-radius: 12px;
+}
+
+/* Indicador de status */
+.status-indicator {
+    padding: 4px 10px;
+    border-radius: 20px;
+    background-color: #064e3b;
+    color: #22c55e;
+    font-size: 0.85rem;
+    font-weight: bold;
 }
 
 /* Conteúdo principal */
 .main-content {
     width: 100%;
-    max-width: 700px;
-    margin: 0 auto;
-    padding: var(--spacing-medium);
+    max-width: none;
+    margin: 0;
+    padding: var(--spacing-large) var(--spacing-medium);
 }
-
-/* Painel de envio */
-.upload-section {
-    background-color: var(--color-surface);
-    padding: var(--spacing-large);
-    border-radius: var(--border-radius);
-}
-
 
 /* Textos do painel */
 .upload-section h2 {
@@ -74,6 +109,12 @@ body {
 .upload-section > p {
     color: var(--color-text-secondary);
     margin-bottom: var(--spacing-large);
+}
+
+/* Painel de envio */
+.upload-section {
+    background-color: transparent;
+    padding: 0;
 }
 
 /* Área de seleção de imagem */
@@ -117,7 +158,6 @@ body {
     opacity: 0.85;
 }
 
-
 /* Texto de orientação da área de envio */
 .upload-area p {
     color: var(--color-text-secondary);
@@ -135,6 +175,38 @@ body {
     margin-bottom: var(--spacing-medium);
 }
 
+/* Estado vazio da pré-visualização */
+#preview-placeholder {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--spacing-small);
+    color: var(--color-text-secondary);
+    text-align: center;
+}
+
+/* Container da pré-visualização */
+.preview-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 138px;
+    padding: var(--spacing-large);
+    background-color: #334155;
+    border-radius: var(--border-radius);
+}
+
+/* Ícone do estado vazio */
+#preview-placeholder svg {
+    color: var(--color-text-secondary);
+}
+
+/* Texto do estado vazio */
+#preview-placeholder p {
+    font-size: 0.9rem;
+}
+
+/* Imagem selecionada */
 #image-preview {
     display: block;
     max-width: 100%;
@@ -144,7 +216,7 @@ body {
     object-fit: contain;
 }
 
-/* Oculta elementos com o atributo hidden */
+/* Ocultar imagem enquanto não houver seleção */
 #image-preview[hidden] {
     display: none;
 }
@@ -172,6 +244,11 @@ body {
     opacity: 0.7;
 }
 
+/* Efeito hover do botão de envio */
+#upload-button:not(:disabled):hover {
+    opacity: 0.85;
+}
+
 /* Mensagem de status */
 #status-message {
     margin-top: var(--spacing-medium);
@@ -180,137 +257,12 @@ body {
     color: var(--color-text-secondary);
 }
 
-/* Efeito hover do botão de envio */
-#upload-button:not(:disabled):hover {
-    opacity: 0.85;
-}
-
-
-/* Container principal */
-.app-container {
-    width: 100%;
-    max-width: 960px;
-    margin: 32px auto;
-    background-color: var(--color-background);
-    border: 1px solid #334155;
-    border-radius: 24px;
-    overflow: hidden;
-}
-
-/* Cabeçalho */
-.app-header {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 18px 16px;
-    background-color: var(--color-surface);
-}
-
-/* Identificação do sistema */
-.brand {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-}
-
-/* Ícone do sistema */
-.brand-icon {
-    width: 46px;
-    height: 46px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background-color: var(--color-primary);
-    color: var(--color-background);
-    border-radius: 12px;
-}
-
-/* Informações da marca */
-.brand-info h1 {
-    font-size: 1.25rem;
-    margin-bottom: 2px;
-}
-
-.brand-info p {
-    color: var(--color-text-secondary);
-    font-size: 0.9rem;
-}
-
-/* Indicador de status */
-.status-indicator {
-    padding: 4px 10px;
-    border-radius: 20px;
-    background-color: #064e3b;
-    color: #22c55e;
-    font-size: 0.85rem;
-    font-weight: bold;
-}
-
-/* Conteúdo principal */
-.main-content {
-    width: 100%;
-    max-width: none;
-    margin: 0;
-    padding: var(--spacing-large) var(--spacing-medium);
-}
-
-/* Painel de envio */
-.upload-section {
-    background-color: transparent;
-    padding: 0;
-}
-
 /* Rodapé */
 .app-footer {
     padding: var(--spacing-medium);
     text-align: center;
     color: var(--color-text-secondary);
     font-size: 0.85rem;
-}
-
-
-/* Container da pré-visualização */
-.preview-container {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    min-height: 138px;
-    padding: var(--spacing-large);
-    background-color: #334155;
-    border-radius: var(--border-radius);
-}
-
-/* Estado vazio da pré-visualização */
-#preview-placeholder {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: var(--spacing-small);
-    color: var(--color-text-secondary);
-    text-align: center;
-}
-
-/* Ícone do estado vazio */
-#preview-placeholder svg {
-    color: var(--color-text-secondary);
-}
-
-/* Texto do estado vazio */
-#preview-placeholder p {
-    font-size: 0.9rem;
-}
-
-/* Imagem selecionada */
-#image-preview {
-    max-width: 100%;
-    max-height: 300px;
-    object-fit: contain;
-    border-radius: var(--border-radius);
-}
-
-/* Ocultar imagem enquanto não houver seleção */
-#image-preview[hidden] {
-    display: none;
 }
 
 /* Responsividade */
