@@ -2,11 +2,22 @@
 
 Sistema de validação de imagens desenvolvido para controlar o envio de arquivos por colaboradores, identificar duplicidades e evitar registros repetidos.
 
+## Prévia do projeto
+
+![Image Validator - Interface](assets/project-preview.png)
+
 ## Sobre o projeto
 
 O Image Validator tem como objetivo centralizar o envio de imagens realizadas por colaboradores, verificando se os arquivos já foram cadastrados ou se apresentam semelhanças visuais com imagens existentes.
 
 O sistema busca garantir maior controle sobre os envios, mantendo o registro do colaborador responsável, da data e do horário de cada envio.
+
+## Demonstração
+
+O projeto está hospedado na Vercel e pode ser
+acessado pelo link abaixo:
+
+🔗 https://image-validation-system.vercel.app
 
 ## Funcionalidades planejadas
 
@@ -47,7 +58,31 @@ Os documentos de planejamento estão disponíveis na pasta `docs/`:
 
 ## Status do projeto
 
-🚧 Em desenvolvimento.
+## Status do projeto
+
+### 1. Planejamento
+- [x] Definição dos requisitos.
+- [x] Definição das regras de negócio.
+- [x] Definição do fluxo do sistema.
+- [x] Documentação inicial.
+
+### 2. Interface
+- [x] Estrutura inicial em HTML.
+- [x] Estilização com CSS.
+- [ ] Interações com JavaScript.
+- [ ] Implementação do Drag and Drop.
+
+### 3. Lógica do sistema
+- [ ] Validação dos arquivos.
+- [ ] Identificação de duplicidade com SHA-256.
+- [ ] Identificação de similaridade com pHash.
+- [ ] Encaminhamento para análise manual.
+
+### 4. Backend e armazenamento
+- [ ] Definição e implementação do backend.
+- [ ] Armazenamento das imagens.
+- [ ] Registro dos colaboradores.
+- [ ] Histórico de envios.
 
 ## Objetivo
 

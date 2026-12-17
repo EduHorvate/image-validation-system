@@ -15,14 +15,21 @@ o desenvolvimento do sistema.
 | 20/11/2026 | Definição dos critérios de duplicidade | SHA-256 e pHash definidos |
 | 20/11/2026 | Definição do envio de imagens | Uma imagem por vez |
 | 20/11/2026 | Definição do armazenamento | Modelo centralizado |
+| 16/12/2026 | Configuração da hospedagem na Vercel	Projeto | publicado e acessível |
 
 ## Problemas encontrados
 
-- Nenhum registrado até o momento.
+- Erro 404 ao acessar o projeto após a publicação na Vercel.
+  A plataforma não estava localizando o arquivo index.html,
+  pois ele estava dentro da pasta front-end.
 
 ## Soluções implementadas
 
-- Nenhuma registrada até o momento.
+- Correção da configuração de publicação na Vercel,
+  definindo a pasta front-end como Root Directory.
+- Realização de um novo deployment utilizando as
+  configurações atualizadas.
+- Publicação realizada com sucesso, solucionando o erro 404.
 
 ## Decisões técnicas
 
