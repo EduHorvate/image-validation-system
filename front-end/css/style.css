@@ -177,7 +177,7 @@ body {
 
 /* Estado vazio da pré-visualização */
 #preview-placeholder {
-    display: flex;
+    display: none;
     flex-direction: column;
     align-items: center;
     gap: var(--spacing-small);
@@ -186,8 +186,10 @@ body {
 }
 
 /* Container da pré-visualização */
+
 .preview-container {
     display: flex;
+    flex-direction: column;
     align-items: center;
     justify-content: center;
     min-height: 138px;
@@ -195,6 +197,7 @@ body {
     background-color: #334155;
     border-radius: var(--border-radius);
 }
+
 
 /* Ícone do estado vazio */
 #preview-placeholder svg {

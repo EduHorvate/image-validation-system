@@ -47,6 +47,14 @@ Utilizado para identificar imagens visualmente semelhantes, incluindo versões r
 
 *Em desenvolvimento.*
 
+## Hospedagem e Deploy
+
+O projeto está hospedado na plataforma **Vercel**, responsável pela publicação e disponibilização da aplicação na internet.
+
+- **Plataforma:** Vercel
+- **Diretório de publicação:** `front-end`
+- **Status:** Publicado e acessível
+
 ## Documentação
 
 Os documentos de planejamento estão disponíveis na pasta `docs/`:

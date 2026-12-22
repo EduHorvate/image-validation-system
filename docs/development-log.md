@@ -39,6 +39,7 @@ o desenvolvimento do sistema.
 - As imagens serão armazenadas de forma centralizada.
 - O método de autenticação dos colaboradores será definido posteriormente.
 - O limite de similaridade do pHash será definido durante os testes.
+- Utilizar a Vercel como plataforma de hospedagem e publicação do projeto.
 
 ## Aprendizados
 
