@@ -26,6 +26,9 @@ registros repetidos.
 - Manter um histórico dos envios realizados.
 - Identificar arquivos exatamente iguais, mesmo quando possuem nomes diferentes.
 - Identificar imagens visualmente semelhantes, mesmo quando foram redimensionadas, comprimidas ou salvas em formatos diferentes.
+- Validar o formato dos arquivos enviados.
+- Limitar o tamanho máximo dos arquivos enviados.
+- Impedir o processamento de arquivos em formatos não permitidos.
 
 
 ## 4. Requisitos Não Funcionais
