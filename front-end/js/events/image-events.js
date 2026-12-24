@@ -1,5 +1,5 @@
-import {imageInput} from "../dom/elements.js";
-import {displayImagePreview} from "../services/image-preview.js";
+import { imageInput, cancelButton } from "../dom/elements.js";
+import { displayImagePreview, clearImagePreview } from "../services/image-preview.js";
 
 export function registerImageEvents() {
     imageInput.addEventListener("change", (event) => {
@@ -18,3 +18,7 @@ export function registerImageEvents() {
         reader.readAsDataURL(selectedFile);
     });
 }
+
+cancelButton.addEventListener("click", () => {
+    clearImagePreview();
+});
