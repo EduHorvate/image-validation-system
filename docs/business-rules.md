@@ -7,6 +7,7 @@
 - Alterar o nome do arquivo não deve permitir duplicidade.
 - O sistema deve verificar a imagem antes de armazená-la.
 - O sistema deverá permitir o envio de apenas uma imagem por vez.
+- O sistema deverá permitir o cancelamento de imagem.
 - O sistema deverá identificar arquivos exatamente iguais utilizando SHA-256.
 - O sistema deverá identificar imagens visualmente semelhantes utilizando hash perceptual (pHash).
  - A identificação deverá considerar imagens com alterações de resolução, compressão ou formato.

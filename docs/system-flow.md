@@ -10,9 +10,9 @@ O objetivo do sistema é impedir que colaboradores enviem a mesma imagem mais de
 
 ```mermaid
 flowchart TD
-    A[Colaborador acessa o sistema] --> B[Seleciona uma imagem]
-    B --> C[Sistema recebe a imagem]
-    C --> D[Valida o arquivo]
+   A[Colaborador acessa o sistema] --> B[Seleciona uma imagem]
+    B --> C[Exibe a pré-visualização]
+    C --> D[Disponibiliza os botões Enviar e Cancelar]
     D --> E{O arquivo é válido?}
 
     E -->|Não| F[Exibe uma mensagem de erro]
@@ -41,6 +41,12 @@ flowchart TD
 ### Etapa 1 — Envio da Imagem
 
 O colaborador acessa o sistema e seleciona uma imagem para enviar.
+
+Após a seleção, o sistema apresenta uma pré-visualização da imagem e disponibiliza dois botões:
+
+Enviar: inicia o processo de validação do arquivo.
+
+Cancelar: limpa a imagem selecionada e remove a pré-visualização, permitindo que o colaborador escolha outra imagem.
 
 ### Etapa 2 — Validação do Arquivo
 

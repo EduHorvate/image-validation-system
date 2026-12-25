@@ -17,7 +17,8 @@ registros repetidos.
 ## 3. Requisitos Funcionais
 
 - Permitir o envio de apenas uma imagem por vez.
-- Permitir o envio de imagens.
+- Permitir o envio de imagem.
+- Permitir o cancelamento de imagem.
 - Identificar imagens duplicadas.
 - Impedir o envio de imagens já cadastradas.
 - Informar o colaborador quando houver duplicidade.

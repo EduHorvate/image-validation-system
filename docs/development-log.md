@@ -16,6 +16,8 @@ o desenvolvimento do sistema.
 | 20/11/2026 | Definição do envio de imagens | Uma imagem por vez |
 | 20/11/2026 | Definição do armazenamento | Modelo centralizado |
 | 16/12/2026 | Configuração da hospedagem na Vercel	Projeto | publicado e acessível |
+| 24/12/2026 | Implementação do botão cancelar | Funcionalidade de cancelamento da seleção de imagem implementada |
+| 25/12/2026 | Atualização da documentação do sistema | Atualização da documentaçao botão cancelar do sistema |
 
 ## Problemas encontrados
 
@@ -36,6 +38,7 @@ o desenvolvimento do sistema.
 - Utilizar SHA-256 para identificar arquivos exatamente iguais.
 - Utilizar hash perceptual (pHash) para identificar imagens visualmente semelhantes.
 - O sistema permitirá o envio de uma imagem por vez.
+- O sistema permitirá o cancelamento de imagem.
 - As imagens serão armazenadas de forma centralizada.
 - O método de autenticação dos colaboradores será definido posteriormente.
 - O limite de similaridade do pHash será definido durante os testes.
